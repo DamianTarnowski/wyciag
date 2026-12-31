@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../src/Wyciag/Wyciag.csproj" />
+    <PackageReference Include="Mt940.Net" />
+    <PackageReference Include="Camt.Net" />
+    <PackageReference Include="Sylvan.Data.Csv" />
+  </ItemGroup>
+</Project>

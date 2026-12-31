@@ -1,0 +1,6 @@
+Wyciag
+Copyright 2026 Damian Tarnowski
+
+Wyciag is an independent reader for selected bank statement formats.
+The format references are recorded in docs/formats.md. No bank
+implementations, account data or standards documents are bundled.

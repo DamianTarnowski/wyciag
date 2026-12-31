@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="src/Wyciag/Wyciag.csproj" />
+  <Project Path="tests/Wyciag.Tests/Wyciag.Tests.csproj" />
+  <Project Path="examples/Wyciag.Example/Wyciag.Example.csproj" />
+  <Project Path="bench/Wyciag.Bench/Wyciag.Bench.csproj" />
+  <Project Path="eng/Wyciag.SchemaCheck/Wyciag.SchemaCheck.csproj" />
+</Solution>

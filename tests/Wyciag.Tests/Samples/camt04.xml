@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:camt.053.001.04">
+  <BkToCstmrStmt>
+    <GrpHdr><MsgId>DEMO-MESSAGE-04</MsgId><CreDtTm>2026-03-06T22:00:00Z</CreDtTm></GrpHdr>
+    <Stmt>
+      <Id>DEMO-STMT-04</Id>
+      <CreDtTm>2026-03-06T22:00:00Z</CreDtTm>
+      <Acct><Id><IBAN>ZZ00SYNTHETIC04</IBAN></Id><Ccy>GBP</Ccy></Acct>
+      <Bal>
+        <Tp><CdOrPrtry><Cd>OPBD</Cd></CdOrPrtry></Tp>
+        <Amt Ccy="GBP">75.00</Amt><CdtDbtInd>CRDT</CdtDbtInd><Dt><Dt>2026-03-05</Dt></Dt>
+      </Bal>
+      <Bal>
+        <Tp><CdOrPrtry><Cd>CLBD</Cd></CdOrPrtry></Tp>
+        <Amt Ccy="GBP">15.00</Amt><CdtDbtInd>DBIT</CdtDbtInd><Dt><Dt>2026-03-06</Dt></Dt>
+      </Bal>
+      <Ntry>
+        <Amt Ccy="GBP">90.00</Amt><CdtDbtInd>DBIT</CdtDbtInd>
+        <RvslInd>true</RvslInd>
+        <Sts>BOOK</Sts>
+        <BookgDt><Dt>2026-03-06</Dt></BookgDt>
+        <BkTxCd><Prtry><Cd>REV</Cd></Prtry></BkTxCd>
+        <NtryDtls>
+          <TxDtls>
+            <Refs><InstrId>DEMO-INSTR-04</InstrId></Refs>
+            <Amt Ccy="GBP">90.00</Amt><CdtDbtInd>DBIT</CdtDbtInd>
+            <RltdPties>
+              <Cdtr><Nm>Example Hotel</Nm></Cdtr>
+              <CdtrAcct><Id><IBAN>ZZ00COUNTERPARTY04</IBAN></Id></CdtrAcct>
+            </RltdPties>
+            <RmtInf><Ustrd>Returned booking</Ustrd></RmtInf>
+          </TxDtls>
+        </NtryDtls>
+      </Ntry>
+    </Stmt>
+  </BkToCstmrStmt>
+</Document>

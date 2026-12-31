@@ -1,0 +1,11 @@
+<Project>
+  <PropertyGroup>
+    <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageVersion Include="xunit.v3" Version="4.0.4" />
+    <PackageVersion Include="Mt940.Net" Version="0.3.0" />
+    <PackageVersion Include="Camt.Net" Version="1.2.0" />
+    <PackageVersion Include="Sylvan.Data.Csv" Version="1.4.4" />
+  </ItemGroup>
+</Project>

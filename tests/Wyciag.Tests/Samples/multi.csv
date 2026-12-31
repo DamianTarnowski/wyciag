@@ -1,0 +1,6 @@
+Date;Posted;Amount;Ccy;Balance;Account;Party;ID;Memo
+2026-01-02;2026-01-02;1 000,00;PLN;1 200,00;A;Example Ltd;00001;"Training; invoice 112"
+2026-01-03;2026-01-04;-15,50;EUR;34,50;A;Café;00002;"Meal ""Blue"""
+2026-01-03;2026-01-03;-200,00;PLN;1 000,00;A;Example Warehouses;00003;"Rent
+February"
+2026-01-04;2026-01-04;10,00;PLN;90,00;B;Example Books;00004;Return

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:camt.053.001.02">
+  <BkToCstmrStmt>
+    <GrpHdr><MsgId>DEMO-MESSAGE-02</MsgId><CreDtTm>2026-03-02T18:00:00Z</CreDtTm></GrpHdr>
+    <Stmt>
+      <Id>DEMO-STMT-02</Id>
+      <ElctrncSeqNb>4</ElctrncSeqNb>
+      <CreDtTm>2026-03-02T18:00:00Z</CreDtTm>
+      <Acct><Id><Othr><Id>DEMO-ACCOUNT-02</Id></Othr></Id><Ccy>USD</Ccy></Acct>
+      <Bal>
+        <Tp><CdOrPrtry><Cd>PRCD</Cd></CdOrPrtry></Tp>
+        <Amt Ccy="USD">3.50</Amt><CdtDbtInd>DBIT</CdtDbtInd>
+        <Dt><Dt>2026-03-01</Dt></Dt>
+      </Bal>
+      <Bal>
+        <Tp><CdOrPrtry><Cd>CLBD</Cd></CdOrPrtry></Tp>
+        <Amt Ccy="USD">4.00</Amt><CdtDbtInd>CRDT</CdtDbtInd>
+        <Dt><Dt>2026-03-02</Dt></Dt>
+      </Bal>
+      <TxsSummry>
+        <TtlNtries>
+          <NbOfNtries>2</NbOfNtries><Sum>12.00</Sum>
+          <TtlNetNtryAmt>7.50</TtlNetNtryAmt><CdtDbtInd>CRDT</CdtDbtInd>
+        </TtlNtries>
+      </TxsSummry>
+      <Ntry>
+        <NtryRef>DEMO-ENTRY-02-A</NtryRef>
+        <Amt Ccy="USD">9.75</Amt><CdtDbtInd>CRDT</CdtDbtInd>
+        <Sts>BOOK</Sts>
+        <BookgDt><Dt>2026-03-02</Dt></BookgDt>
+        <ValDt><Dt>2026-03-01</Dt></ValDt>
+        <AcctSvcrRef>DEMO-BANK-02-A</AcctSvcrRef>
+        <BkTxCd><Domn><Cd>PMNT</Cd><Fmly><Cd>RCDT</Cd><SubFmlyCd>ESCT</SubFmlyCd></Fmly></Domn></BkTxCd>
+        <NtryDtls>
+          <TxDtls>
+            <Refs><InstrId>DEMO-INSTR-02</InstrId><EndToEndId>DEMO-E2E-02</EndToEndId></Refs>
+            <AmtDtls><TxAmt><Amt Ccy="USD">9.75</Amt></TxAmt></AmtDtls>
+            <RltdPties>
+              <Dbtr><Nm>Example Supplies</Nm></Dbtr>
+              <DbtrAcct><Id><Othr><Id>DEMO-SUPPLIES</Id></Othr></Id></DbtrAcct>
+            </RltdPties>
+            <RmtInf><Ustrd>Invoice &amp; shipping</Ustrd><Ustrd>Ref 102</Ustrd></RmtInf>
+            <AddtlTxInf>See reference</AddtlTxInf>
+          </TxDtls>
+        </NtryDtls>
+      </Ntry>
+      <Ntry>
+        <Amt Ccy="USD">2.25</Amt><CdtDbtInd>DBIT</CdtDbtInd>
+        <Sts>BOOK</Sts>
+        <ValDt><Dt>2026-03-02</Dt></ValDt>
+        <BkTxCd><Prtry><Cd>FEE</Cd></Prtry></BkTxCd>
+        <AddtlNtryInf>Service charge</AddtlNtryInf>
+      </Ntry>
+    </Stmt>
+  </BkToCstmrStmt>
+</Document>

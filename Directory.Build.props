@@ -1,0 +1,22 @@
+<Project>
+  <PropertyGroup>
+    <TargetFrameworks>net10.0;net11.0</TargetFrameworks>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <Deterministic>true</Deterministic>
+    <Version>0.1.0-preview.1</Version>
+    <Authors>Damian Tarnowski</Authors>
+    <Copyright>Copyright 2026 Damian Tarnowski</Copyright>
+    <PackageLicenseExpression>Apache-2.0</PackageLicenseExpression>
+    <PackageTags>bank;statement;mt940;camt053;csv;iso20022;reconciliation;nativeaot</PackageTags>
+    <PublishRepositoryUrl>true</PublishRepositoryUrl>
+    <EmbedUntrackedSources>true</EmbedUntrackedSources>
+    <ContinuousIntegrationBuild Condition="'$(Configuration)' == 'Release' And Exists('$(MSBuildThisFileDirectory).git')">true</ContinuousIntegrationBuild>
+    <PathMap Condition="'$(Configuration)' == 'Release' And !Exists('$(MSBuildThisFileDirectory).git')">$(MSBuildThisFileDirectory)=/_/</PathMap>
+    <IncludeSymbols>true</IncludeSymbols>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+</Project>

@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:camt.053.001.08">
+  <BkToCstmrStmt>
+    <GrpHdr>
+      <MsgId>DEMO-MESSAGE-08</MsgId><CreDtTm>2026-03-05T00:01:00+02:00</CreDtTm>
+      <MsgPgntn><PgNb>1</PgNb><LastPgInd>true</LastPgInd></MsgPgntn>
+    </GrpHdr>
+    <Stmt>
+      <Id>DEMO-STMT-08</Id>
+      <StmtPgntn><PgNb>1</PgNb><LastPgInd>true</LastPgInd></StmtPgntn>
+      <ElctrncSeqNb>17</ElctrncSeqNb>
+      <LglSeqNb>9</LglSeqNb>
+      <CreDtTm>2026-03-05T00:01:00+02:00</CreDtTm>
+      <Acct><Id><Othr><Id>DEMO-ACCOUNT-08</Id></Othr></Id><Ccy>EUR</Ccy></Acct>
+      <Bal>
+        <Tp><CdOrPrtry><Cd>OPBD</Cd></CdOrPrtry></Tp>
+        <Amt Ccy="EUR">100.00</Amt><CdtDbtInd>CRDT</CdtDbtInd>
+        <Dt><Dt>2026-03-03</Dt></Dt>
+      </Bal>
+      <Bal>
+        <Tp><CdOrPrtry><Cd>CLBD</Cd></CdOrPrtry></Tp>
+        <Amt Ccy="EUR">0.00</Amt><CdtDbtInd>CRDT</CdtDbtInd>
+        <Dt><Dt>2026-03-04</Dt></Dt>
+      </Bal>
+      <Bal>
+        <Tp><CdOrPrtry><Cd>CLAV</Cd></CdOrPrtry></Tp>
+        <Amt Ccy="EUR">75.00</Amt><CdtDbtInd>CRDT</CdtDbtInd>
+        <Dt><Dt>2026-03-04</Dt></Dt>
+      </Bal>
+      <TxsSummry>
+        <TtlNtries>
+          <NbOfNtries>2</NbOfNtries><Sum>160.00</Sum>
+          <TtlNetNtry><Amt>100.00</Amt><CdtDbtInd>DBIT</CdtDbtInd></TtlNetNtry>
+        </TtlNtries>
+        <TtlCdtNtries><NbOfNtries>1</NbOfNtries><Sum>30</Sum></TtlCdtNtries>
+        <TtlDbtNtries><NbOfNtries>1</NbOfNtries><Sum>130</Sum></TtlDbtNtries>
+      </TxsSummry>
+      <Ntry>
+        <NtryRef>DEMO-BATCH-08</NtryRef>
+        <Amt Ccy="EUR">130.00</Amt><CdtDbtInd>DBIT</CdtDbtInd>
+        <Sts><Cd>BOOK</Cd></Sts>
+        <BookgDt><DtTm>2026-03-04T00:01:00.500+02:00</DtTm></BookgDt>
+        <AcctSvcrRef>DEMO-BANK-08-A</AcctSvcrRef>
+        <BkTxCd><Prtry><Cd>OUT</Cd></Prtry></BkTxCd>
+        <NtryDtls>
+          <TxDtls>
+            <Refs><AcctSvcrRef>DEMO-REF-08-A</AcctSvcrRef><TxId>TX-A</TxId></Refs>
+            <Amt Ccy="EUR">100.00</Amt><CdtDbtInd>DBIT</CdtDbtInd>
+            <RltdPties><Cdtr><Pty><Nm>First Example</Nm></Pty></Cdtr></RltdPties>
+            <RmtInf><Strd><RfrdDocInf><Nb>DEMO-INVOICE-A</Nb></RfrdDocInf>
+              <CdtrRefInf><Ref>CR-A</Ref></CdtrRefInf></Strd></RmtInf>
+          </TxDtls>
+          <TxDtls>
+            <Refs><TxId>TX-B</TxId></Refs>
+            <Amt Ccy="EUR">30.00</Amt><CdtDbtInd>DBIT</CdtDbtInd>
+            <RltdPties><Cdtr><Pty><Nm>Second Example</Nm></Pty></Cdtr></RltdPties>
+            <RmtInf><Ustrd>Invoice B</Ustrd></RmtInf>
+          </TxDtls>
+        </NtryDtls>
+        <AddtlNtryInf>Supplier payments</AddtlNtryInf>
+      </Ntry>
+      <Ntry>
+        <NtryRef>DEMO-RETURN-08</NtryRef>
+        <Amt Ccy="EUR">30.00</Amt><CdtDbtInd>CRDT</CdtDbtInd>
+        <RvslInd>true</RvslInd>
+        <Sts><Cd>BOOK</Cd></Sts>
+        <BookgDt><Dt>2026-03-04</Dt></BookgDt>
+        <BkTxCd><Prtry><Cd>RETURN</Cd></Prtry></BkTxCd>
+      </Ntry>
+    </Stmt>
+  </BkToCstmrStmt>
+</Document>

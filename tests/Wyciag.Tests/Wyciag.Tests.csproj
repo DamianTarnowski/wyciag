@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="xunit.v3" />
+    <ProjectReference Include="../../src/Wyciag/Wyciag.csproj" />
+    <EmbeddedResource Include="Samples/*" />
+    <Using Include="Xunit" />
+  </ItemGroup>
+</Project>
